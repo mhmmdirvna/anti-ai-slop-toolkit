@@ -1,0 +1,10 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "anti-ai-slop",
+  "version": "0.1.0",
+  "description": "Evidence-based quality audits and targeted improvements for code, SQL, UI/UX and writing.",
+  "author": {
+    "name": "panlip"
+  },
+  "license": "MIT"
+}
